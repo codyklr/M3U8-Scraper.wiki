@@ -13,6 +13,8 @@
 
 **write_to_file:**
 * This function will write all .m3u8 links found to a file named `links.txt` in the directory `main.py` is located in.
+* [jump to function](https://github.com/cody-k/M3U8-Scraper/blob/main/main.py#L79)
 
 **print_to_terminal**
 * This function will print all .m3u8 links found directly to the terminal the script was run in.
+* [jump to function](https://github.com/cody-k/M3U8-Scraper/blob/main/main.py#L88)
